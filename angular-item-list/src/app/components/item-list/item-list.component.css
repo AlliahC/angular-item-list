@@ -1,0 +1,43 @@
+.item-list-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+}
+
+.item-list {
+  list-style: none;
+  padding: 0;
+}
+
+.item-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background-color: #fafafa;
+}
+
+.item-card h3 {
+  margin: 0 0 0.25rem 0;
+  color: #222;
+}
+
+.item-card p {
+  margin: 0;
+  color: #555;
+}
+
+.status-message {
+  color: #666;
+  font-style: italic;
+}
+
+.error-message {
+  color: #b00020;
+}
+
+.error-message button {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+}

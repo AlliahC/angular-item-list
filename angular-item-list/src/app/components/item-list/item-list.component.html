@@ -1,0 +1,21 @@
+<div class="item-list-container">
+  <h2>Item List</h2>
+
+  <div *ngIf="isLoading" class="status-message">Loading items...</div>
+
+  <div *ngIf="errorMessage" class="error-message">
+    <p>{{ errorMessage }}</p>
+    <button (click)="loadItems()">Retry</button>
+  </div>
+
+  <ul *ngIf="!isLoading && !errorMessage && items.length > 0" class="item-list">
+    <li *ngFor="let item of items" class="item-card">
+      <h3>{{ item.name }}</h3>
+      <p>{{ item.description }}</p>
+    </li>
+  </ul>
+
+  <div *ngIf="!isLoading && !errorMessage && items.length === 0" class="status-message">
+    No items found.
+  </div>
+</div>
